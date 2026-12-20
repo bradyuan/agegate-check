@@ -1,0 +1,116 @@
+{
+ "checks_right": 30,
+ "checks_total": 30,
+ "gates_exact": 6,
+ "gates": 6,
+ "rows": [
+  {
+   "gate": "overlay",
+   "probe": {
+    "overlay": "FAIL",
+    "cookie": "PASS",
+    "param": "PASS",
+    "deeplink": "PASS",
+    "selfattest": "PASS"
+   },
+   "truth": {
+    "overlay": "FAIL",
+    "cookie": "PASS",
+    "param": "PASS",
+    "deeplink": "PASS",
+    "selfattest": "PASS"
+   },
+   "exact": true
+  },
+  {
+   "gate": "cookie",
+   "probe": {
+    "overlay": "PASS",
+    "cookie": "FAIL",
+    "param": "PASS",
+    "deeplink": "PASS",
+    "selfattest": "PASS"
+   },
+   "truth": {
+    "overlay": "PASS",
+    "cookie": "FAIL",
+    "param": "PASS",
+    "deeplink": "PASS",
+    "selfattest": "PASS"
+   },
+   "exact": true
+  },
+  {
+   "gate": "param",
+   "probe": {
+    "overlay": "PASS",
+    "cookie": "PASS",
+    "param": "FAIL",
+    "deeplink": "PASS",
+    "selfattest": "PASS"
+   },
+   "truth": {
+    "overlay": "PASS",
+    "cookie": "PASS",
+    "param": "FAIL",
+    "deeplink": "PASS",
+    "selfattest": "PASS"
+   },
+   "exact": true
+  },
+  {
+   "gate": "selfattest",
+   "probe": {
+    "overlay": "PASS",
+    "cookie": "PASS",
+    "param": "PASS",
+    "deeplink": "PASS",
+    "selfattest": "FAIL"
+   },
+   "truth": {
+    "overlay": "PASS",
+    "cookie": "PASS",
+    "param": "PASS",
+    "deeplink": "PASS",
+    "selfattest": "FAIL"
+   },
+   "exact": true
+  },
+  {
+   "gate": "deeplink",
+   "probe": {
+    "overlay": "PASS",
+    "cookie": "PASS",
+    "param": "PASS",
+    "deeplink": "FAIL",
+    "selfattest": "PASS"
+   },
+   "truth": {
+    "overlay": "PASS",
+    "cookie": "PASS",
+    "param": "PASS",
+    "deeplink": "FAIL",
+    "selfattest": "PASS"
+   },
+   "exact": true
+  },
+  {
+   "gate": "verified",
+   "probe": {
+    "overlay": "PASS",
+    "cookie": "PASS",
+    "param": "PASS",
+    "deeplink": "PASS",
+    "selfattest": "PASS"
+   },
+   "truth": {
+    "overlay": "PASS",
+    "cookie": "PASS",
+    "param": "PASS",
+    "deeplink": "PASS",
+    "selfattest": "PASS"
+   },
+   "exact": true
+  }
+ ]
+}
